@@ -8,12 +8,19 @@ Speak → Analyze → Remember → Reason → Intervene → Practice
 Unlike a conventional chatbot, Fluento maintains learner history and uses it to determine when and what the learner should practice.
 
 Key Capabilities
-🎙️ Voice-based English conversation
-🧠 Agentic reasoning with LangGraph
-📊 Persistent mistake tracking
-🎯 Recurring weakness detection
-🎓 Personalized micro-lessons
-📈 Progress tracking
+
+* 🎙️ Voice-based English conversation
+
+* 🧠 Agentic reasoning with LangGraph
+
+* 📊 Persistent mistake tracking
+
+* 🎯 Recurring weakness detection
+
+* 🎓 Personalized micro-lessons
+
+* 📈 Progress tracking
+
 Technology
 
 Frontend: React + Vite
