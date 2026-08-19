@@ -12,26 +12,26 @@ Requirements
 
 Backend
 
-cd backend
+* cd backend
 
-python -m venv venv
+* python -m venv venv
 
 Windows:
 
-venv\Scripts\activate
+* venv\Scripts\activate
 
 Install dependencies:
 
-pip install -r requirements.txt
+* pip install -r requirements.txt
 
 Create .env:
 
-GOOGLE_API_KEY=your_key
+* GOOGLE_API_KEY=your_key
 
-GROQ_API_KEY=your_key
+* GROQ_API_KEY=your_key
 
 Frontend
 
-cd frontend
+* cd frontend
 
-npm install
+* npm install
