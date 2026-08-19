@@ -1,14 +1,14 @@
 Requirements
 
-Python 3.10+
+* Python 3.10+
 
-Node.js
+* Node.js
 
-npm
+* npm
 
-Google Gemini API key
+* Google Gemini API key
 
-Groq API key
+* Groq API key
 
 Backend
 
