@@ -14,7 +14,7 @@ Origin Allowlist: The FastAPI backend uses CORS middleware and allows requests o
 
 * http://localhost:5173
 
-*http://localhost:3000
+* http://localhost:3000
 
 This prevents unauthorized browser-based cross-origin requests from arbitrary domains.
 
