@@ -1,45 +1,19 @@
 System Architecture
-                    ┌───────────────┐
-                    │     User      │
-                    │     🎙️        │
-                    └───────┬───────┘
-                            │
-                            ▼
-                    ┌───────────────┐
-                    │   Whisper STT │
-                    └───────┬───────┘
-                            │
-                            ▼
-                 ┌─────────────────────┐
-                 │   LangGraph Agent   │
-                 │                     │
-                 │  Analyze → Reason   │
-                 │      → Act          │
-                 └───────┬─────────────┘
-                         │
-          ┌──────────────┼──────────────┐
-          ▼              ▼              ▼
-    ┌──────────┐   ┌──────────┐   ┌───────────┐
-    │ Analyze  │   │  Query   │   │  Generate │
-    │ Mistakes │   │ History  │   │  Lesson   │
-    └──────────┘   └──────────┘   └───────────┘
-          │              │              │
-          └──────────────┼──────────────┘
-                         ▼
-                   ┌────────────┐
-                   │   SQLite   │
-                   └─────┬──────┘
-                         │
-                         ▼
-                 ┌───────────────┐
-                 │ Tutor Response │
-                 └───────┬───────┘
-                         │
-                         ▼
-                  ┌─────────────┐
-                  │  Edge-TTS   │
-                  └──────┬──────┘
-                         │
-                         ▼
-                       🔊 User
 
+User Voice
+    ↓
+Whisper STT
+    ↓
+Conversation Transcript
+    ↓
+LangGraph ReAct Agent
+    ├── Analyze Mistakes
+    ├── Query Learner History
+    ├── Evaluate Recurring Weakness
+    └── Generate Lesson
+    ↓
+Adaptive Response
+    ↓
+Edge-TTS
+    ↓
+User
