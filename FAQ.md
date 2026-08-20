@@ -10,7 +10,7 @@ No. Voice is the interface. The key functionality is the agentic learning loop:
 
 Analyze → Remember → Reason → Intervene → Adapt
 
-Why use an Agent?
+**Why use an Agent?**
 
 The agent decides when intervention is necessary and what the learner should practice based on historical evidence.
 
