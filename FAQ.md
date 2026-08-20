@@ -1,4 +1,5 @@
 FAQ
+
 What makes Fluento different from a normal chatbot?
 
 A normal chatbot primarily responds to the current conversation. Fluento maintains learner memory and uses historical mistakes to adapt future learning.
